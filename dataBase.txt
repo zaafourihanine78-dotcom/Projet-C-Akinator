@@ -1,0 +1,219 @@
+Etre vivant?
+Un animal?
+Vit dans l'eau?
+A des nageoires?
+Est un mammifere?
+Est tres grand?
+Baleine
+NULL
+NULL
+Dauphin
+NULL
+NULL
+A des dents tranchantes?
+Requin
+NULL
+NULL
+Poisson rouge
+NULL
+NULL
+A une carapace?
+A des pinces?
+Crabe
+NULL
+NULL
+Tortue de mer
+NULL
+NULL
+Grenouille
+NULL
+NULL
+Peut voler?
+Est un oiseau?
+Est un rapace?
+Aigle
+NULL
+NULL
+Pigeon
+NULL
+NULL
+Chauve-souris
+NULL
+NULL
+Est domestique?
+Aboie?
+Chien
+NULL
+NULL
+Miaule?
+Chat
+NULL
+NULL
+Cheval
+NULL
+NULL
+Est un carnivore?
+A une criniere?
+Lion
+NULL
+NULL
+Loup
+NULL
+NULL
+A une trompe?
+Elephant
+NULL
+NULL
+Girafe
+NULL
+NULL
+Un personnage?
+Un footballeur?
+tunisien?
+Joue encore?
+Est defenseur?
+Joue a gauche?
+Joue a Al Ahly?
+Ali Maaloul
+NULL
+NULL
+Joue en Europe?
+Ali Abdi
+NULL
+NULL
+Montassar Talbi
+NULL
+NULL
+Dylan Bronn
+NULL
+NULL
+Est attaquant?
+Wahbi Khazri
+NULL
+NULL
+Youssef Msakni
+NULL
+NULL
+Est un general?
+Hannibal
+NULL
+NULL
+Tarek Dhiab
+NULL
+NULL
+Est bresilien?
+Pele
+NULL
+NULL
+Lionel Messi
+NULL
+NULL
+Est un homme politique?
+A ete president?
+Est le premier president?
+Bourguiba
+NULL
+NULL
+A ete renverse en 2011?
+Ben Ali
+NULL
+NULL
+Kais Saied
+NULL
+NULL
+Hannibal Barca
+NULL
+NULL
+Est un scientifique?
+A decouvert la relativite?
+Albert Einstein
+NULL
+NULL
+Marie Curie
+NULL
+NULL
+Est un chanteur?
+Mohamed Abdelwahab
+NULL
+NULL
+Tarak Ibn Ziyad
+NULL
+NULL
+Est une plante?
+Donne des fruits?
+Pousse en Tunisie?
+Olivier
+NULL
+NULL
+Pommier
+NULL
+NULL
+Arbre
+NULL
+NULL
+Champignon
+NULL
+NULL
+Quelque chose electronique?
+Est portable?
+Sert a appeler?
+Telephone
+NULL
+NULL
+A un clavier?
+Ordinateur portable
+NULL
+NULL
+Tablette
+NULL
+NULL
+Affiche des images?
+Est utilise pour regarder des films?
+Television
+NULL
+NULL
+Ecran d'ordinateur
+NULL
+NULL
+Sert a imprimer?
+Imprimante
+NULL
+NULL
+Routeur
+NULL
+NULL
+A des pages ?
+Raconte une histoire?
+Livre
+NULL
+NULL
+Cahier
+NULL
+NULL
+Est un meuble?
+On s'assoit dessus?
+Chaise
+NULL
+NULL
+Sert a dormir?
+Lit
+NULL
+NULL
+Table
+NULL
+NULL
+Est un vehicule?
+A deux roues?
+Velo
+NULL
+NULL
+Voiture
+NULL
+NULL
+Sert a ecrire?
+Stylo
+NULL
+NULL
+Verre
+NULL
+NULL
